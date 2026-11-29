@@ -4,6 +4,13 @@
   "releases": [
     {
       "tag": "public",
+      "version": "OS4.02.0.XPQCNXM",
+      "isNew": true,
+      "device": "test",
+      "codename": "kunzite",
+      "state": "公开版发布"
+    {
+      "tag": "public",
       "version": "OS4.0.2.0.XPQCNXM",
       "isNew": true,
       "device": "红米 Note 15",
