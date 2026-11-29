@@ -8,7 +8,11 @@
       "isNew": true,
       "device": "红米 Note 15",
       "codename": "kunzite",
-      "state": "公开版发布"
+      "state": "公开版发布",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "public",
@@ -16,7 +20,11 @@
       "isNew": false,
       "device": "小米 18 Fold",
       "codename": "lhasa",
-      "state": "内测了 8 天后公开"
+      "state": "内测了 8 天后公开",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "public",
@@ -24,7 +32,11 @@
       "isNew": false,
       "device": "红米 K90 Pro Max",
       "codename": "myron",
-      "state": "内测了 4 天后公开"
+      "state": "内测了 4 天后公开",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "public",
@@ -32,7 +44,11 @@
       "isNew": false,
       "device": "红米 Note 15 Pro",
       "codename": "lapis",
-      "state": "内测了 1 天后公开"
+      "state": "内测了 1 天后公开",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "public",
@@ -40,7 +56,11 @@
       "isNew": false,
       "device": "红米 Note 15 Pro+",
       "codename": "flourite",
-      "state": "内测了 1 天后公开"
+      "state": "内测了 1 天后公开",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "public",
@@ -48,7 +68,11 @@
       "isNew": false,
       "device": "红米 Note 17 Pro",
       "codename": "iolite",
-      "state": "公开版发布"
+      "state": "公开版发布",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
     },
     {
       "tag": "alpha",
@@ -56,7 +80,95 @@
       "isNew": false,
       "device": "红米 K100 Pro Max",
       "codename": "songyuan",
-      "state": "今天是内测的第 2 天"
+      "state": "今天是内测的第 2 天",
+      "date": "",
+      "android": "",
+      "hasRecovery": false,
+      "hasFastboot": false
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.31.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "11-18",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": false
+    },
+    {
+      "tag": "wipe",
+      "version": "OS4.0.30.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "11-15",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": false
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.29.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "11-03",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": true
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.27.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "10-19",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": true
+    },
+    {
+      "tag": "wipe",
+      "version": "OS4.0.25.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "10-12",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": false
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.24.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "10-09",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": true
+    },
+    {
+      "tag": "wipe",
+      "version": "OS4.0.23.0.XEOCNXM",
+      "isNew": false,
+      "device": "小米 18 Pro Max",
+      "codename": "madrid",
+      "state": "",
+      "date": "10-07",
+      "android": "17.0",
+      "hasRecovery": true,
+      "hasFastboot": false
     }
   ],
   "devices": [
@@ -68,7 +180,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFE04444",
-      "image": "images/madrid.jpg"
+      "image": "images/madrid.jpg",
+      "spec": "第六代骁龙 8 超级至尊版"
     },
     {
       "name": "小米 18 Pro",
@@ -78,7 +191,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFF87171",
-      "image": "images/hongkong.jpg"
+      "image": "images/hongkong.jpg",
+      "spec": "第六代骁龙 8 至尊版"
     },
     {
       "name": "小米 18 Fold",
@@ -88,7 +202,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFBE123C",
-      "image": "images/lhasa.jpg"
+      "image": "images/lhasa.jpg",
+      "spec": "玄戒 O3"
     },
     {
       "name": "小米 17T Pro",
@@ -98,7 +213,8 @@
       "hasOs3": true,
       "hasOs4": true,
       "coverColor": "FFA78BFA",
-      "image": ""
+      "image": "",
+      "spec": ""
     },
     {
       "name": "小米 17T",
@@ -108,7 +224,8 @@
       "hasOs3": true,
       "hasOs4": true,
       "coverColor": "FFCBD5E1",
-      "image": ""
+      "image": "",
+      "spec": ""
     }
   ],
   "stale": [
