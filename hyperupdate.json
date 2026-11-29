@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29",
+  "releases": [
+    {
+      "tag": "public",
+      "version": "OS4.0.2.0.XPQCNXM",
+      "isNew": true,
+      "device": "红米 Note 15",
+      "codename": "kunzite",
+      "state": "公开版发布"
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.31.0.XPNCNXM",
+      "isNew": false,
+      "device": "小米 18 Fold",
+      "codename": "lhasa",
+      "state": "内测了 8 天后公开"
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.8.0.XPMCNXM",
+      "isNew": false,
+      "device": "红米 K90 Pro Max",
+      "codename": "myron",
+      "state": "内测了 4 天后公开"
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.1.0.XPPCNXM",
+      "isNew": false,
+      "device": "红米 Note 15 Pro",
+      "codename": "lapis",
+      "state": "内测了 1 天后公开"
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.1.0.XPRCNXM",
+      "isNew": false,
+      "device": "红米 Note 15 Pro+",
+      "codename": "flourite",
+      "state": "内测了 1 天后公开"
+    },
+    {
+      "tag": "public",
+      "version": "OS4.0.1.0.XDQCNXM",
+      "isNew": false,
+      "device": "红米 Note 17 Pro",
+      "codename": "iolite",
+      "state": "公开版发布"
+    },
+    {
+      "tag": "alpha",
+      "version": "OS4.0.9.0.XGNCNXM",
+      "isNew": false,
+      "device": "红米 K100 Pro Max",
+      "codename": "songyuan",
+      "state": "今天是内测的第 2 天"
+    }
+  ],
+  "devices": [
+    {
+      "name": "小米 18 Pro Max",
+      "codename": "madrid",
+      "date": "2026-09-23",
+      "latestVersion": "OS4.0.31.0.XEOCNXM",
+      "hasOs3": false,
+      "hasOs4": true,
+      "coverColor": "FFE04444"
+    },
+    {
+      "name": "小米 18 Pro",
+      "codename": "hongkong",
+      "date": "2026-09-23",
+      "latestVersion": "OS4.0.33.0.XFRCNXM",
+      "hasOs3": false,
+      "hasOs4": true,
+      "coverColor": "FFF87171"
+    },
+    {
+      "name": "小米 18 Fold",
+      "codename": "lhasa",
+      "date": "2026-09-07",
+      "latestVersion": "OS4.0.31.0.XPNCNXM",
+      "hasOs3": false,
+      "hasOs4": true,
+      "coverColor": "FFBE123C"
+    },
+    {
+      "name": "小米 17T Pro",
+      "codename": "warhol",
+      "date": "2026-06-08",
+      "latestVersion": "OS4.0.5.0.XPSCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFA78BFA"
+    },
+    {
+      "name": "小米 17T",
+      "codename": "chagall",
+      "date": "2026-06-08",
+      "latestVersion": "OS4.0.6.0.XPTCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1"
+    }
+  ],
+  "stale": [
+    {"name": "红米 Note 12 Turbo", "codename": "ruby", "days": 46},
+    {"name": "小米 14", "codename": "socrates", "days": 38},
+    {"name": "红米 K70", "codename": "vermeer", "days": 33}
+  ]
+}
