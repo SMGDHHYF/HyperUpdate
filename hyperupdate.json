@@ -191,8 +191,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFF87171",
-      "image": "",
-      "spec": ""
+      "image": "images/hongkong.jpg",
+      "spec": "第六代骁龙 8 至尊版"
     },
     {
       "name": "小米 18 Fold",
@@ -202,8 +202,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFBE123C",
-      "image": "",
-      "spec": ""
+      "image": "images/lhasa.jpg",
+      "spec": "玄戒 O3"
     },
     {
       "name": "小米 17T Pro",
