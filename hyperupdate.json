@@ -4,13 +4,6 @@
   "releases": [
     {
       "tag": "public",
-      "version": "OS4.02.0.XPQCNXM",
-      "isNew": true,
-      "device": "test",
-      "codename": "kunzite",
-      "state": "公开版发布"
-    {
-      "tag": "public",
       "version": "OS4.0.2.0.XPQCNXM",
       "isNew": true,
       "device": "红米 Note 15",
@@ -74,7 +67,7 @@
       "latestVersion": "OS4.0.31.0.XEOCNXM",
       "hasOs3": false,
       "hasOs4": true,
-      "coverColor": "FFE04444"
+      "coverColor": "FFE04444",
       "image": "images/madrid.jpg"
     },
     {
@@ -84,7 +77,8 @@
       "latestVersion": "OS4.0.33.0.XFRCNXM",
       "hasOs3": false,
       "hasOs4": true,
-      "coverColor": "FFF87171"
+      "coverColor": "FFF87171",
+      "image": ""
     },
     {
       "name": "小米 18 Fold",
@@ -93,7 +87,8 @@
       "latestVersion": "OS4.0.31.0.XPNCNXM",
       "hasOs3": false,
       "hasOs4": true,
-      "coverColor": "FFBE123C"
+      "coverColor": "FFBE123C",
+      "image": ""
     },
     {
       "name": "小米 17T Pro",
@@ -102,7 +97,8 @@
       "latestVersion": "OS4.0.5.0.XPSCNXM",
       "hasOs3": true,
       "hasOs4": true,
-      "coverColor": "FFA78BFA"
+      "coverColor": "FFA78BFA",
+      "image": ""
     },
     {
       "name": "小米 17T",
@@ -111,12 +107,25 @@
       "latestVersion": "OS4.0.6.0.XPTCNXM",
       "hasOs3": true,
       "hasOs4": true,
-      "coverColor": "FFCBD5E1"
+      "coverColor": "FFCBD5E1",
+      "image": ""
     }
   ],
   "stale": [
-    {"name": "红米 Note 12 Turbo", "codename": "ruby", "days": 46},
-    {"name": "小米 14", "codename": "socrates", "days": 38},
-    {"name": "红米 K70", "codename": "vermeer", "days": 33}
+    {
+      "name": "红米 Note 12 Turbo",
+      "codename": "ruby",
+      "days": 46
+    },
+    {
+      "name": "小米 14",
+      "codename": "socrates",
+      "days": 38
+    },
+    {
+      "name": "红米 K70",
+      "codename": "vermeer",
+      "days": 33
+    }
   ]
 }
