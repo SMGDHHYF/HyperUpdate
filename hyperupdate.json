@@ -191,8 +191,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFF87171",
-      "image": "images/hongkong.jpg",
-      "spec": "第六代骁龙 8 至尊版"
+      "image": "",
+      "spec": ""
     },
     {
       "name": "小米 18 Fold",
@@ -202,8 +202,8 @@
       "hasOs3": false,
       "hasOs4": true,
       "coverColor": "FFBE123C",
-      "image": "images/lhasa.jpg",
-      "spec": "玄戒 O3"
+      "image": "",
+      "spec": ""
     },
     {
       "name": "小米 17T Pro",
@@ -226,23 +226,336 @@
       "coverColor": "FFCBD5E1",
       "image": "",
       "spec": ""
-    }
-  ],
-  "stale": [
+    },
     {
-      "name": "红米 Note 12 Turbo",
-      "codename": "ruby",
-      "days": 46
+      "name": "小米 17 Max",
+      "codename": "byron",
+      "date": "2026-05-21",
+      "latestVersion": "OS4.0.5.0.XAFCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 17 Ultra",
+      "codename": "nezha",
+      "date": "2025-12-25",
+      "latestVersion": "OS4.0.7.0.XPACNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 17 Pro Max",
+      "codename": "popsicle",
+      "date": "2025-09-25",
+      "latestVersion": "OS4.0.8.0.XPBCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 17 Pro",
+      "codename": "pandora",
+      "date": "2025-09-25",
+      "latestVersion": "OS4.0.8.0.XBLCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 17",
+      "codename": "pudding",
+      "date": "2025-09-25",
+      "latestVersion": "OS4.0.6.0.XPCCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 15S Pro",
+      "codename": "dijun",
+      "date": "2025-05-22",
+      "latestVersion": "OS4.0.5.0.XODCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 15 Ultra",
+      "codename": "xuanyuan",
+      "date": "2025-02-27",
+      "latestVersion": "OS4.0.5.0.XOACNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 15 Pro",
+      "codename": "haotian",
+      "date": "2024-10-29",
+      "latestVersion": "OS4.0.4.0.XOBCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 15",
+      "codename": "dada",
+      "date": "2024-10-29",
+      "latestVersion": "OS4.0.5.0.XOCCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 14 Ultra",
+      "codename": "aurora",
+      "date": "2024-02-22",
+      "latestVersion": "OS3.0.308.0.WNACNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 14 Pro",
+      "codename": "shennong",
+      "date": "2023-10-26",
+      "latestVersion": "OS3.0.310.0.WNBCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
     },
     {
       "name": "小米 14",
-      "codename": "socrates",
-      "days": 38
+      "codename": "houji",
+      "date": "2023-10-26",
+      "latestVersion": "OS3.0.307.0.WNCCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
     },
     {
-      "name": "红米 K70",
-      "codename": "vermeer",
-      "days": 33
+      "name": "小米 13 Ultra",
+      "codename": "ishtar",
+      "date": "2023-04-18",
+      "latestVersion": "OS3.0.308.0.WMACNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 13 Pro",
+      "codename": "nuwa",
+      "date": "2022-12-11",
+      "latestVersion": "OS3.0.312.0.WMBCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 13",
+      "codename": "fuxi",
+      "date": "2022-12-11",
+      "latestVersion": "OS3.0.310.0.WMCCNXM",
+      "hasOs3": true,
+      "hasOs4": true,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12S Ultra",
+      "codename": "thor",
+      "date": "2022-07-04",
+      "latestVersion": "OS3.0.6.0.VLACNXM",
+      "hasOs3": true,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12S Pro",
+      "codename": "unicorn",
+      "date": "2022-07-04",
+      "latestVersion": "OS3.0.4.0.VLECNXM",
+      "hasOs3": true,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12S",
+      "codename": "mayfly",
+      "date": "2022-07-04",
+      "latestVersion": "OS3.0.3.0.VLTCNXM",
+      "hasOs3": true,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12 Pro 天玑版",
+      "codename": "daumier",
+      "date": "2022-07-04",
+      "latestVersion": "OS2.0.6.0.ULGCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12 Pro",
+      "codename": "zeus",
+      "date": "2021-12-28",
+      "latestVersion": "OS3.0.3.0.VLBCNXM",
+      "hasOs3": true,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12",
+      "codename": "cupid",
+      "date": "2021-12-28",
+      "latestVersion": "OS3.0.3.0.VLCCNXM",
+      "hasOs3": true,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 12X",
+      "codename": "psyche",
+      "date": "2021-12-28",
+      "latestVersion": "OS1.0.15.0.TLDCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 11 青春活力版",
+      "codename": "lisa",
+      "date": "2021-12-09",
+      "latestVersion": "OS2.0.16.0.UKOCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 11 Ultra",
+      "codename": "star",
+      "date": "2021-03-29",
+      "latestVersion": "OS2.0.7.0.UKACNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 11 Pro",
+      "codename": "star",
+      "date": "2021-03-29",
+      "latestVersion": "OS2.0.7.0.UKACNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 11",
+      "codename": "venus",
+      "date": "2020-12-28",
+      "latestVersion": "OS2.0.6.0.UKBCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 10S",
+      "codename": "thyme",
+      "date": "2021-03-10",
+      "latestVersion": "OS1.0.4.0.TGACNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 10 至尊纪念版",
+      "codename": "cas",
+      "date": "2020-08-11",
+      "latestVersion": "OS1.0.4.0.TJJCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 10 Pro",
+      "codename": "cmi",
+      "date": "2020-02-13",
+      "latestVersion": "OS1.0.9.0.TJACNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
+    },
+    {
+      "name": "小米 10",
+      "codename": "umi",
+      "date": "2020-02-13",
+      "latestVersion": "OS1.0.7.0.TJBCNXM",
+      "hasOs3": false,
+      "hasOs4": false,
+      "coverColor": "FFCBD5E1",
+      "image": "",
+      "spec": ""
     }
   ]
 }
